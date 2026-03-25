@@ -27,9 +27,9 @@ export default function UsersPage() {
     }
 
 
-    // if (users.length === 0) {
-    //     return <div>No users found.</div>;
-    // }
+    if (users.length === 0) {
+        return <div>No users found.</div>;
+    }
 
 
     
